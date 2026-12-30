@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "mastra_base_turso",
+  "project_id": "54eaaf5f-79e7-4519-a053-8ec3ceec1080"
+}
